@@ -1,0 +1,6 @@
+{
+  "name": "ស្ថាប័ន ម.ស.ក | M.S.K Institution",
+  "description": "Official institutional portal of ស្ថាប័ន ម.ស.ក (M.S.K Institution) featuring governance transparency, laws and regulations, official announcements, organizational structure, and public publications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
